@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Faiza Avrilia Nova</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&family=Playfair+Display:wght@500&display=swap" rel="stylesheet">
+
+<style>
+body {
+  margin:0;
+  font-family: 'Poppins', sans-serif;
+  background: linear-gradient(to bottom, #ffc0cb, #ffe4e1);
+  color:#4a2c2c;
+}
+
+/* EMOJI JATUH */
+.emoji {
+  position: fixed;
+  top: -50px;
+  font-size: 24px;
+  animation: jatuh linear infinite;
+  z-index:1;
+  pointer-events:none;
+}
+
+@keyframes jatuh {
+  0% { transform: translateY(0) rotate(0deg); opacity:1; }
+  100% { transform: translateY(100vh) rotate(360deg); opacity:0; }
+}
+
+/* HALAMAN */
+.center {
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  height:100vh;
+  flex-direction:column;
+  position:relative;
+  z-index:2;
+}
+
+h1 {
+  font-family: 'Playfair Display', serif;
+  font-size:36px;
+  color:#ff4d88;
+}
+
+button {
+  padding:12px 25px;
+  border:none;
+  border-radius:25px;
+  background:#ff69b4;
+  color:white;
+  font-size:16px;
+  cursor:pointer;
+  margin-top:20px;
+  box-shadow:0 4px 10px rgba(255,105,180,0.4);
+}
+
+button:hover {
+  background:#ff4d88;
+}
+
+/* MAIN */
+#main {
+  display:none;
+  padding:20px;
+  position:relative;
+  z-index:2;
+}
+
+h2 {
+  font-family: 'Playfair Display', serif;
+  color:#d63384;
+}
+
+/* CARD */
+.card {
+  margin:15px 0;
+  padding:18px;
+  border-radius:18px;
+  background: rgba(255,255,255,0.85);
+  backdrop-filter: blur(6px);
+  box-shadow:0 6px 20px rgba(255,105,180,0.2);
+  position:relative;
+  overflow:hidden;
+}
+
+/* BACKGROUND EMOJI HALUS */
+.card::before {
+  content:"💐 🌺 🌹 💐 🌺 🌹 💐 🌺 🌹";
+  position:absolute;
+  top:10px;
+  left:10px;
+  font-size:18px;
+  opacity:0.15;
+  z-index:0;
+}
+
+/* SEMUA FOTO DISAMAKAN */
+.card img {
+  width:100%;
+  max-height:300px;
+  object-fit:cover;
+  border-radius:15px;
+  display:block;
+  margin-bottom:10px;
+}
+
+/* TEKS */
+.card * {
+  position:relative;
+  z-index:2;
+}
+
+.title {
+  font-weight:600;
+  font-size:18px;
+  margin-bottom:8px;
+  color:#c2185b;
+}
+</style>
+
+</head>
+
+<body>
+
+<div class="center" id="welcome">
+  <h1>halo avril😙🤍</h1>
+  <button onclick="masuk()">Masuk</button>
+</div>
+
+<div id="main">
+  <h2>Faiza Avrilia Nova ✨</h2>
+
+  <div class="card">
+    <img src="https://i.ibb.co.com/spzqPbB7/a.jpg">
+    <p>(masa kecil)Dalam foto ini, Faiza terlihat anggun dan sederhana. Wajahnya memancarkan
+  ketenangan dan kebaikan hati yang tulus tiada yang palsu.sangst lucu Senyumnya memberikan kesan hangat
+  dan nyaman bagi siapa saja yang melihatnya.
+
+(KAYAK KIYOWO" GITU YA🤭🤩)
+
+</p>
+  </div>
+
+  <div class="card">
+    <img src="https://i.ibb.co.com/DH7tLB9g/IMG-20260129-WA0012.jpg">
+    <p>Di sini terlihat sisi lembut dan ramah dari Faiza. Tatapan matanya penuh
+      ketulusan, menunjukkan pribadi yang baik dan penuh perhatian terhadap orang lain
+tidak salah jika seseorang suka padanya☺️.</p>
+  </div>
+
+  <div class="card">
+    <img src="https://i.ibb.co.com/h1M9RHCT/IMG-20260228-WA0017.jpg">
+    <p>Pose yang sederhana namun penuh makna.</p>
+  </div>
+
+  <div class="card">
+    <img src="https://i.ibb.co.com/qM2rztgj/Screenshot-2026-03-05-13-00-39-61.jpg">
+    <p>Sejak kecil, Faiza sudah terlihat ceria dan penuh kebahagiaan. Senyumnya
+      polos dan tulus, mencerminkan hati yang baik sejak dini.
+teruslah seperti itu seseorang dan mungkin semua orang akan ikut senang dengan keceriaan mu itu🕊️</p>
+  </div>
+
+  <div class="card">
+    <img src="https://i.ibb.co.com/S75qkgFK/IMG-20260322-19283169.jpg">
+    <p>hahaha🤭🥰,Mungkin ini adalah salah satu bukti bahwa Faiza telah dewasa 
+dia sudah memiliki pasangan yang selalu ingin menemani senang dan duka nya.</p>
+  </div>
+
+  <div class="card">
+    <img src="https://i.ibb.co.com/FqgBSBS9/IMG-20260303-WA0114.jpg">
+    <p>mungkin dia sedang memberikan pap kepada seseorang sebelum 
+trawih di masjid Dengan ekspresi yang santai, Faiza menunjukkan kepribadian yang hangat dan
+      mudah didekati mungkin dia friendly 🗿🗿. Aura positifnya terasa jelas.</p>
+  </div>
+
+  <div class="card">
+    <img src="https://i.ibb.co.com/tw9F9SYG/IMG-20260321-WA0068.jpg">
+    <p>Senyumnya begitu manis dan tulus.</p>
+  </div>
+
+  <div class="card">
+    <img src="https://i.ibb.co.com/Z6wfFhhX/IMG-20260215-WA0024.jpg">
+    <p>Dalam foto ini, Faiza terlihat dewasa dan elegan. Tatapan matanya
+      menunjukkan ketenangan dan kedewasaan dalam bersikap.</p>
+  </div>
+
+</div>
+
+<script>
+function masuk() {
+  document.getElementById("welcome").style.display = "none";
+  document.getElementById("main").style.display = "block";
+}
+
+const emojis = ["🕊️","🤍","🥰","💖","🤩"];
+
+function createEmoji() {
+  const emoji = document.createElement("div");
+  emoji.className = "emoji";
+  emoji.innerText = emojis[Math.floor(Math.random() * emojis.length)];
+
+  emoji.style.left = Math.random() * window.innerWidth + "px";
+  emoji.style.animationDuration = (3 + Math.random() * 3) + "s";
+  emoji.style.fontSize = (18 + Math.random() * 20) + "px";
+
+  document.body.appendChild(emoji);
+
+  setTimeout(() => {
+    emoji.remove();
+  }, 6000);
+}
+
+setInterval(createEmoji, 300);
+</script>
+
+</body>
+</html>
